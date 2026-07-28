@@ -1,0 +1,208 @@
+/* ===========================
+   NAVBAR
+=========================== */
+
+.navbar {
+     position: fixed;
+     top: 0;
+     left: 0;
+     width: 100%;
+     height: 82px;
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     background: rgba(10, 10, 10, 0.9);
+     backdrop-filter: blur(18px);
+     border-bottom: 1px solid rgba(255, 255, 255, .08);
+     z-index: 1000;
+}
+
+.navbar-container {
+     width: 100%;
+     max-width: 1400px;
+     padding: 0 7%;
+     display: flex;
+     justify-content: space-between;
+     align-items: center;
+}
+
+/* ===========================
+   LOGO
+=========================== */
+
+.logo {
+     display: inline-flex;
+     align-items: center;
+     text-decoration: none;
+     user-select: none;
+     transition: transform .25s ease;
+}
+
+.logo:hover {
+     transform: translateY(-1px);
+}
+
+.logo-red,
+.logo-white {
+     font-family: "Orbitron", sans-serif;
+     font-size: 2.1rem;
+     font-weight: 900;
+     line-height: 1;
+     letter-spacing: .06rem;
+     text-transform: uppercase;
+}
+
+/* RED */
+
+.logo-red {
+     background: linear-gradient(to bottom,
+               #ff9090 0%,
+               #ff5959 20%,
+               #d62828 55%,
+               #7b0000 100%);
+
+     -webkit-background-clip: text;
+     -webkit-text-fill-color: transparent;
+     background-clip: text;
+
+     text-shadow:
+          0 1px 0 rgba(255, 255, 255, .08),
+          0 0 10px rgba(214, 40, 40, .20);
+}
+
+/* CREST */
+
+.logo-white {
+     margin-left: -.04rem;
+
+     background: linear-gradient(to bottom,
+               #ffffff 0%,
+               #f5f5f5 20%,
+               #d3d3d3 55%,
+               #ffffff 100%);
+
+     -webkit-background-clip: text;
+     -webkit-text-fill-color: transparent;
+     background-clip: text;
+
+     text-shadow:
+          0 1px 0 rgba(255, 255, 255, .18),
+          0 0 8px rgba(255, 255, 255, .15);
+}
+
+.logo:hover .logo-red {
+     filter: brightness(1.1);
+}
+
+.logo:hover .logo-white {
+     filter: brightness(1.08);
+}
+
+/* ===========================
+   NAV LINKS
+=========================== */
+
+.nav-links {
+     display: flex;
+     align-items: center;
+     gap: 40px;
+}
+
+.nav-link {
+     position: relative;
+     color: #bfbfbf;
+     text-decoration: none;
+     font-size: 1rem;
+     font-weight: 600;
+     transition: .3s;
+     padding: 30px 0;
+}
+
+.nav-link:hover {
+     color: #ffffff;
+}
+
+.nav-link::after {
+     content: "";
+     position: absolute;
+     left: 0;
+     bottom: 20px;
+     width: 0;
+     height: 3px;
+     background: #d32f2f;
+     border-radius: 999px;
+     transition: width .3s ease;
+}
+
+.nav-link:hover::after {
+     width: 100%;
+}
+
+.nav-link.active {
+     color: #ffffff;
+}
+
+.nav-link.active::after {
+     width: 100%;
+}
+
+/* ===========================
+   PAGE OFFSET
+=========================== */
+
+html {
+     scroll-behavior: smooth;
+}
+
+section {
+     scroll-margin-top: 90px;
+}
+
+/* ===========================
+   MOBILE
+=========================== */
+
+@media (max-width: 900px) {
+
+     .navbar-container {
+          padding: 0 25px;
+     }
+
+     .nav-links {
+          gap: 22px;
+     }
+
+     .logo-red,
+     .logo-white {
+          font-size: 1.7rem;
+     }
+
+}
+
+@media (max-width: 650px) {
+
+     .navbar {
+          height: auto;
+          padding: 18px 0;
+     }
+
+     .navbar-container {
+          flex-direction: column;
+          gap: 18px;
+     }
+
+     .nav-links {
+          flex-wrap: wrap;
+          justify-content: center;
+          gap: 20px;
+     }
+
+     .nav-link {
+          padding: 10px 0;
+     }
+
+     .nav-link::after {
+          bottom: -6px;
+     }
+
+}

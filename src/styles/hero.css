@@ -1,0 +1,95 @@
+.hero {
+     min-height: 100vh;
+     display: flex;
+     align-items: center;
+     justify-content: space-between;
+     padding: 150px 8% 80px;
+     background: #050505;
+     overflow: hidden;
+}
+
+.hero-left {
+     width: 48%;
+     z-index: 2;
+}
+
+.hero-tag {
+     color: #ff3131;
+     font-size: .95rem;
+     letter-spacing: 7px;
+     font-weight: 700;
+     margin-bottom: 25px;
+}
+
+.hero h1 {
+     font-size: 5.8rem;
+     line-height: 1.02;
+     font-weight: 800;
+     color: white;
+     margin-bottom: 35px;
+}
+
+.hero h1 span {
+     color: #ff3131;
+}
+
+.hero-text {
+     color: #bcbcbc;
+     font-size: 1.2rem;
+     line-height: 1.8;
+     max-width: 620px;
+     margin-bottom: 50px;
+}
+
+.hero-buttons {
+     display: flex;
+     gap: 22px;
+}
+
+.primary {
+     padding: 18px 42px;
+     border: none;
+     border-radius: 999px;
+     background: linear-gradient(135deg, #ff3131, #b70018);
+     color: white;
+     font-size: 1rem;
+     font-weight: 700;
+     cursor: pointer;
+     transition: .3s;
+}
+
+.primary:hover {
+     transform: translateY(-3px);
+     box-shadow: 0 0 25px rgba(255, 49, 49, .25);
+}
+
+.secondary {
+     padding: 18px 42px;
+     border-radius: 999px;
+     background: transparent;
+     border: 1px solid rgba(255, 255, 255, .25);
+     color: white;
+     font-size: 1rem;
+     font-weight: 600;
+     cursor: pointer;
+     transition: .3s;
+}
+
+.secondary:hover {
+     border-color: #ff3131;
+}
+
+.hero-right {
+     width: 50%;
+     display: flex;
+     justify-content: center;
+     align-items: center;
+}
+
+.hero-logo {
+     width: 100%;
+     max-width: 720px;
+     display: block;
+     filter: none;
+     animation: none;
+}
